@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+npm-debug.log*
+public/avatars/*
+!public/avatars/.gitkeep
+build/
+coverage/
+.DS_Store
+Thumbs.db
+
+# Local helper scripts (contain credentials — never commit)
+commit_history.sh
+push_group_repo.sh
+
